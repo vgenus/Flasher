@@ -1,0 +1,20 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+*.swiftpm/
+
+# Built macOS app bundles
+*.app/
+
+# Xcode / macOS
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.dSYM/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
